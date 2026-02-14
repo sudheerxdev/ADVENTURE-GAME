@@ -1,61 +1,79 @@
-# 🏔️ Adventure Game
+# Adventure Game
 
-![Game Screenshot] <img width="1911" height="888" alt="Screenshot 2025-07-19 183017" src="https://github.com/user-attachments/assets/239fbce6-e89d-4733-b1d1-a9bb4ee659ea" />
+A pixel-art vertical platformer built with HTML5 Canvas, CSS, and vanilla JavaScript.
 
-A simple pixel-art style adventure platformer game built with HTML5, CSS3, and JavaScript. The player jumps from one floating platform to another in a serene forest sky environment.
+Live Demo: https://sudheerrrrrit.github.io/ADVENTURE-GAME/
 
-## 🌐 Live Demo
+## Features
 
-👉 [Play Now](https://sudheerrrrrit.github.io/ADVENTURE-GAME/)
+- Responsive canvas with aspect-ratio-safe scaling
+- Keyboard, touch buttons, and swipe controls
+- Gravity-based physics and platform collision
+- Game states: loading, start, pause, game over
+- Height-based score and persistent high score (localStorage)
+- Progressive difficulty (moving and breakable platforms)
+- Parallax background, cloud motion, camera smoothing
+- Jump particles and player shadow polish
+- Audio system: jump SFX, looping BGM, mute toggle
+- Fullscreen toggle
+- Optional install support (PWA manifest + service worker)
 
-## 🎮 Features
+## Controls
 
-- Classic 2D pixel-art environment
-- Smooth platform jumping mechanics
-- Layered parallax background with animated clouds
-- Keyboard-based controls
-- Mobile-friendly design (optional based on implementation)
+Desktop:
+- A / Left Arrow: Move left
+- D / Right Arrow: Move right
+- W / Up Arrow / Space: Jump
+- P: Pause/Resume
+- M: Mute/Unmute
 
-## 🎯 Objective
+Mobile:
+- On-screen Left / Right / Jump buttons
+- Swipe left/right for quick move burst
+- Swipe up to jump
 
-Navigate the platforms by jumping across them and reaching as high as possible without falling.
+## Project Structure
 
-## 🕹️ Controls
+```text
+ADVENTURE-GAME/
+|-- index.html
+|-- css/
+|   `-- style.css
+|-- js/
+|   |-- game.js
+|   `-- legacy/
+|       |-- index.js
+|       |-- player.js
+|       |-- keyboard.js
+|       |-- drawing.js
+|       |-- generator.js
+|       `-- collisionDetection.js
+|-- sounds/
+|   |-- jump.wav
+|   `-- music.mp3
+|-- textures.png
+|-- background.png
+|-- trees.png
+|-- manifest.webmanifest
+|-- sw.js
+|-- app-icon.svg
+`-- README.md
+```
 
-- **Left Arrow / A** – Move Left  
-- **Right Arrow / D** – Move Right  
-- **Up Arrow / W / Space** – Jump  
+## Run Locally
 
-## 🧰 Technologies Used
-
-- HTML5 Canvas
-- CSS3
-- Vanilla JavaScript
-- Pixel assets (custom or open-source)
-
-## 🚀 Getting Started
-
-1. Clone the repository:
+1. Clone the repo:
    ```bash
    git clone https://github.com/sudheerrrrrit/ADVENTURE-GAME.git
-Open index.html in your browser to start playing.
+   ```
+2. Open `index.html` in your browser.
 
-📁 Folder Structure
-arduino
-Copy
-Edit
-ADVENTURE-GAME/
-├── index.html
-├── style.css
-├── game.js
-├── assets/
-│   ├── player/
-│   ├── platforms/
-│   └── background/
-└── README.md
-📷 Screenshots
-<img width="1911" height="888" alt="Screenshot 2025-07-19 183017" src="https://github.com/user-attachments/assets/239fbce6-e89d-4733-b1d1-a9bb4ee659ea" />
+For service worker and install flow testing, use a local HTTP server (not `file://`) or GitHub Pages.
 
-📄 License
-This project is licensed under the MIT License.
+## Deployment
 
+The project is static and ready for GitHub Pages.
+
+## License
+
+MIT License
